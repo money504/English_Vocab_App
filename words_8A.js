@@ -1,4 +1,4 @@
-// 根據你的課本 Unit 1 ~ Unit 5 字彙掃描站建立的完整單字與片語庫
+// 根據你的課本 Unit 1 ~ Unit 6 字彙掃描站建立的完整單字與片語庫
 window.wordDatabase = [
     // --- Unit 1: How Was the Weather in Australia? ---
     { word: "summer vacation", pos: "片", zh: "暑假", en_eg: "I went to Japan during my summer vacation.", zh_eg: "我在暑假去了日本。" },
@@ -205,6 +205,55 @@ window.wordDatabase = [
     { word: "get off", pos: "片", zh: "下 (車、飛機等)", en_eg: "Get off the bus at the next stop.", zh_eg: "在下一站下車。" },
     { word: "get", pos: "v.", zh: "到達", en_eg: "When will we get home?", zh_eg: "我們什麼時候會到家？" },
     { word: "right", pos: "adj.", zh: "右邊 (的)", en_eg: "Turn right at the corner.", zh_eg: "在轉角右轉。" },
-    { word: "fly", pos: "v.", zh: "飛行；駕駛", en_eg: "Birds can fly high in the sky.", zh_eg: "鳥兒可以在天空中高飛。" }
+    { word: "fly", pos: "v.", zh: "飛行；駕駛", en_eg: "Birds can fly high in the sky.", zh_eg: "鳥兒可以在天空中高飛。" },
+
+    // --- Unit 6: I'll Take Two Pairs of Gloves ---
+    { word: "will", pos: "aux.", zh: "將", en_eg: "I will call you back later.", zh_eg: "我晚點會回電給你。" },
+    { word: "ugly", pos: "adj.", zh: "醜的", en_eg: "That old building looks really ugly.", zh_eg: "那棟舊建築看起來真的很醜。" },
+    { word: "sweater", pos: "n.", zh: "毛衣", en_eg: "She wore a warm sweater in winter.", zh_eg: "她在冬天穿了一件保暖的毛衣。" },
+    { word: "tonight", pos: "adv./n.", zh: "今晚", en_eg: "Are you free tonight?", zh_eg: "你今晚有空嗎？" },
+    { word: "funny", pos: "adj.", zh: "滑稽的", en_eg: "He told a very funny joke.", zh_eg: "他講了一個非常滑稽的笑話。" },
+    { word: "cost", pos: "v./n.", zh: "價錢為；花費", en_eg: "How much does this jacket cost?", zh_eg: "這件夾克多少錢？" },
+    { word: "price", pos: "n.", zh: "價格", en_eg: "The price of the shoes is reasonable.", zh_eg: "這雙鞋的價格很合理。" },
+    { word: "spend", pos: "v.", zh: "花費 (時間、金錢)", en_eg: "I spent two hours finishing my homework.", zh_eg: "我花了兩小時完成功課。" },
+    { word: "expensive", pos: "adj.", zh: "昂貴的", en_eg: "This watch is too expensive for me.", zh_eg: "這支手錶對我來說太貴了。" },
+    { word: "on sale", pos: "片", zh: "特價中", en_eg: "These sweaters are on sale today.", zh_eg: "這些毛衣今天特價中。" },
+    { word: "pair", pos: "n.", zh: "(一) 雙；(一) 對", en_eg: "I bought a new pair of gloves.", zh_eg: "我買了一雙新手套。" },
+    { word: "total", pos: "n./adj.", zh: "總計 (的)；全部 (的)", en_eg: "The total cost is five hundred dollars.", zh_eg: "總共花費是五百元。" },
+    { word: "pay", pos: "v./n.", zh: "付費；工資", en_eg: "I will pay by cash at the counter.", zh_eg: "我會在櫃檯付現。" },
+    { word: "thousand", pos: "n.", zh: "千", en_eg: "The coat costs two thousand dollars.", zh_eg: "這件外套要價兩千元。" },
+    { word: "tomorrow", pos: "adv./n.", zh: "明天", en_eg: "See you tomorrow morning.", zh_eg: "明天早上見。" },
+    { word: "dress", pos: "v./n.", zh: "打扮；洋裝", en_eg: "She wore a red dress to the party.", zh_eg: "她穿了一件紅洋裝去派對。" },
+    { word: "cap", pos: "n.", zh: "(前有遮簷的) 帽子", en_eg: "He always wears a baseball cap outdoors.", zh_eg: "他在戶外總是戴著棒球帽。" },
+    { word: "shirt", pos: "n.", zh: "襯衫", en_eg: "He needs a white shirt for the interview.", zh_eg: "他面試需要一件白襯衫。" },
+    { word: "belt", pos: "n.", zh: "腰帶", en_eg: "Put on a leather belt with your pants.", zh_eg: "穿長褲時繫上一條皮帶。" },
+    { word: "jeans", pos: "n.", zh: "牛仔褲", en_eg: "I like wearing comfortable jeans.", zh_eg: "我喜歡穿舒適的牛仔褲。" },
+    { word: "sock", pos: "n.", zh: "襪子", en_eg: "I can't find my left sock.", zh_eg: "我找不到我的左腳襪子。" },
+    { word: "tie", pos: "n.", zh: "領帶", en_eg: "My father wears a tie to work.", zh_eg: "我父親上班時會打領帶。" },
+    { word: "pants", pos: "n.", zh: "長褲", en_eg: "These pants are a little too long.", zh_eg: "這件長褲有點太長了。" },
+    { word: "shoe", pos: "n.", zh: "鞋", en_eg: "Take off your shoes before entering.", zh_eg: "進屋前請脫鞋。" },
+    { word: "T-shirt", pos: "n.", zh: "T恤", en_eg: "It's hot today, so wear a T-shirt.", zh_eg: "今天很熱，穿件T恤吧。" },
+    { word: "shorts", pos: "n.", zh: "短褲", en_eg: "He wears shorts when playing basketball.", zh_eg: "他打籃球時穿短褲。" },
+    { word: "hat", pos: "n.", zh: "帽子", en_eg: "Put on a hat to block the sun.", zh_eg: "戴頂帽子遮陽吧。" },
+    { word: "coat", pos: "n.", zh: "外套", en_eg: "It is cold outside; put on your coat.", zh_eg: "外面很冷，穿上你的外套。" },
+    { word: "skirt", pos: "n.", zh: "裙子", en_eg: "She bought a blue skirt yesterday.", zh_eg: "她昨天買了一條藍裙子。" },
+    { word: "glasses", pos: "n.", zh: "眼鏡", en_eg: "I have to wear glasses to read.", zh_eg: "我看書時必須戴眼鏡。" },
+    { word: "ring", pos: "n.", zh: "戒指；環 (狀物)", en_eg: "She wears a silver ring on her finger.", zh_eg: "她手指上戴著一枚銀戒指。" },
+    { word: "fast", pos: "adj./adv.", zh: "快的；快地", en_eg: "He can run very fast.", zh_eg: "他可以跑得非常快。" },
+    { word: "low", pos: "adj.", zh: "低的", en_eg: "The price is low during the sale.", zh_eg: "特賣期間價格很低。" },
+    { word: "cheap", pos: "adj.", zh: "便宜的", en_eg: "This bag is cheap and useful.", zh_eg: "這個包包便宜又好用。" },
+    { word: "what's more", pos: "片", zh: "而且", en_eg: "The hotel is clean; what's more, it's near the station.", zh_eg: "這家飯店很乾淨；而且它靠近車站。" },
+    { word: "most", pos: "adj.", zh: "大部分的", en_eg: "Most students ride bikes to school.", zh_eg: "大部分學生騎單車上學。" },
+    { word: "hurt", pos: "v.", zh: "傷害", en_eg: "Be careful not to hurt your back.", zh_eg: "小心別傷到你的背。" },
+    { word: "high", pos: "adj.", zh: "高的", en_eg: "The price of fruit is high this week.", zh_eg: "這週水果的價格很高。" },
+    { word: "save", pos: "v.", zh: "節省", en_eg: "We can save money by cooking at home.", zh_eg: "我們可以在家煮飯來省錢。" },
+    { word: "would like", pos: "片", zh: "想要", en_eg: "I would like a cup of hot coffee.", zh_eg: "我想要一杯熱咖啡。" },
+    { word: "change", pos: "n.", zh: "找零", en_eg: "Here is your change, ten dollars.", zh_eg: "這是找你的零錢，十元。" },
+    { word: "take", pos: "v.", zh: "花費 (時間)", en_eg: "It takes about twenty minutes to get there.", zh_eg: "到那裡大約要花二十分鐘。" },
+    { word: "take off", pos: "片", zh: "脫下", en_eg: "Please take off your wet shoes.", zh_eg: "請脫下你的濕鞋子。" },
+    { word: "come off", pos: "片", zh: "從…脫落", en_eg: "A button came off my shirt.", zh_eg: "我襯衫上的一顆鈕扣掉了。" },
+    { word: "second", pos: "n.", zh: "秒", en_eg: "Wait a second, I'm coming.", zh_eg: "等一下，我來了。" },
+    { word: "checkout", pos: "n.", zh: "結帳處", en_eg: "Please go to the checkout to pay.", zh_eg: "請到結帳處付款。" },
+    { word: "cash", pos: "n.", zh: "現金", en_eg: "Do you have enough cash with you?", zh_eg: "你身上有帶足夠的現金嗎？" }
 ];
 console.log("wordDatabase loaded", window.wordDatabase.length);
